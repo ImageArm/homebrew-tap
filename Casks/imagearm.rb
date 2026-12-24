@@ -1,6 +1,6 @@
 cask "imagearm" do
-  version "1.7.0"
-  sha256 "37cd986bd3afc40a5fffa931bd0cd0880a75586f378bdb96af5782e15524afb2"
+  version "1.7.1"
+  sha256 "e6efa0402cbeee2f9e277269019e72a1174e4f91e4899cdd5094b7535ee6764c"
 
   url "https://github.com/ImageArm/ImageArm/releases/download/v#{version}/ImageArm-#{version}.dmg"
   name "ImageArm"
